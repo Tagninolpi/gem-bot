@@ -11,3 +11,6 @@ PORT: int = int(os.getenv("PORT", "8080"))
 
 # Set to "true" once you add slash commands in a future cog.
 SYNC_COMMANDS: bool = os.getenv("SYNC_COMMANDS", "false").lower() == "true"
+
+
+STATUS_CHANNEL_ID: int = int(os.getenv("STATUS_CHANNEL_ID") or WELCOME_CHANNEL_ID)

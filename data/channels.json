@@ -1,0 +1,88 @@
+{
+  "_help": "Fill each 'id' with the channel ID (Discord: right-click channel > Copy Channel ID, with Developer Mode on). While id is 0 the plain channel name is shown instead of a clickable link. Add or edit channels freely, no code changes needed.",
+  "intro": {
+    "title": "🌟 Your private tour of the server",
+    "description": "Welcome, mortal! Use the buttons below to walk through the server **step by step**.\n\nOnly you can see this message. Click **Next** to begin. ➡️"
+  },
+  "categories": [
+    {
+      "emoji": "🏛️",
+      "name": "Gates of Olympus",
+      "description": "Start here! These channels are for arriving, learning the rules and getting to know everyone.",
+      "channels": [
+        {
+          "id": 1581996698404786176,
+          "emoji": "🌠",
+          "name": "divine-gates",
+          "description": "Where every new mortal is welcomed. This is where your journey begins."
+        },
+        {
+          "id": 1581995436686835794,
+          "emoji": "📜",
+          "name": "sacred-commandments",
+          "description": "The server rules. Please read them and follow them. Bad behavior gets you kicked."
+        },
+        {
+          "id": 1581994964605345943,
+          "emoji": "🕯️",
+          "name": "mortal-introductions",
+          "description": "Introduce yourself! Share your in-game name and a bit about you."
+        },
+      ]
+    },
+    {
+      "emoji": "💎",
+      "name": "Celestial Treasury",
+      "description": "Everything about gems: how to earn them, how to spend them, and how to ask for free ones.",
+      "channels": [
+        {
+          "id": 1583859376278736916,
+          "emoji": "⛏️",
+          "name": "stardust-mining",
+          "description": "Learn how to gain gems in the game. How account linking and the weekly challenge work. Read this before asking for free gems."
+        },
+        {
+          "id": 1583895297170473172,
+          "emoji": "🏺",
+          "name": "offerings-altar",
+          "description": "The best ways to spend your gems so they help you progress faster."
+        },
+        {
+          "id": 1583860004690075848,
+          "emoji": "🌟",
+          "name": "blessed-testimonies",
+          "description": "Once you have read and agreed to how it works, write your application here: why you want gems and how many."
+        }
+      ]
+    },
+    {
+      "emoji": "⚡",
+      "name": "Pantheon Council",
+      "description": "Grow within the alliance and help shape the server.",
+      "channels": [
+        {
+          "id": 1583859640566026318,
+          "emoji": "👑",
+          "name": "ascension-ranks",
+          "description": "Request a role here. Stay active and show your devotion to be promoted."
+        },
+        {
+          "id": 1583859679073927299,
+          "emoji": "🔮",
+          "name": "oracle-proposals",
+          "description": "Got an idea to improve the server? Suggest it here."
+        },
+        {
+          "id": 0,
+          "emoji": "🌟",
+          "name": "blessed-testimonies",
+          "description": "Share your experience, and read what others have to say."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "title": "🎉 You are ready to ascend!",
+    "description": "That's the whole tour. Start by reading the rules, introduce yourself, and have fun!\n\nIf you ever need this tour again, just click **Discover the server** on any welcome message."
+  }
+}
